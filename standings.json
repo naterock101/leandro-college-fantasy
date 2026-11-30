@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-29T16:57:47.897Z",
+  "generatedAt": "2026-11-30T08:30:44.040Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": false,
-  "linesFetchedAt": "2026-11-29T16:57:46.134Z",
+  "linesFetchedAt": "2026-11-30T08:30:39.919Z",
   "standings": [
     {
       "manager": "adam",
       "points": 199,
       "wins": 84,
       "losses": 36,
-      "remaining": 3,
-      "ceiling": 205,
+      "remaining": 4,
+      "ceiling": 207,
       "collisionLoss": 0,
       "teams": {
         "Virginia Tech": {
@@ -102,8 +102,8 @@
           "wins": 10,
           "losses": 2,
           "points": 20,
-          "remaining": 0,
-          "ceiling": 20
+          "remaining": 1,
+          "ceiling": 22
         },
         "Fresno State": {
           "team": "Fresno State",
@@ -739,8 +739,8 @@
       "points": 164,
       "wins": 65,
       "losses": 55,
-      "remaining": 1,
-      "ceiling": 167,
+      "remaining": 2,
+      "ceiling": 169,
       "collisionLoss": 0,
       "teams": {
         "Louisville": {
@@ -828,8 +828,8 @@
           "wins": 10,
           "losses": 2,
           "points": 20,
-          "remaining": 0,
-          "ceiling": 20
+          "remaining": 1,
+          "ceiling": 22
         },
         "Washington State": {
           "team": "Washington State",
@@ -980,8 +980,8 @@
   "projection": {
     "key": "0|14",
     "label": "Week 14",
-    "games": 8,
-    "projected": 8,
+    "games": 9,
+    "projected": 9,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -989,14 +989,14 @@
     "managers": {
       "adam": {
         "wins": 85,
-        "losses": 38,
+        "losses": 39,
         "points": 201,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 2.4,
-        "expectedPoints": 201.4,
-        "expectedWins": 85.2,
-        "expectedLosses": 37.8,
+        "expectedGained": 3,
+        "expectedPoints": 202,
+        "expectedWins": 85.5,
+        "expectedLosses": 38.5,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1066,15 +1066,15 @@
         "modelled": 0
       },
       "leandro": {
-        "wins": 66,
+        "wins": 67,
         "losses": 55,
-        "points": 167,
-        "gained": 3,
+        "points": 169,
+        "gained": 5,
         "rankDelta": 0,
-        "expectedGained": 2.5,
-        "expectedPoints": 166.5,
-        "expectedWins": 65.8,
-        "expectedLosses": 55.2,
+        "expectedGained": 3.9,
+        "expectedPoints": 167.9,
+        "expectedWins": 66.5,
+        "expectedLosses": 55.5,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -12250,9 +12250,9 @@
           "spread": -2.5,
           "favorite": "Utah",
           "formatted": "Utah -2.5",
-          "overUnder": 60.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "overUnder": 61.5,
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12285,8 +12285,8 @@
           "favorite": "Georgia",
           "formatted": "Georgia -9.5",
           "overUnder": 44.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12295,7 +12295,7 @@
         "id": 401869535,
         "week": 14,
         "seasonType": "regular",
-        "date": "2026-12-05T00:00:00.000Z",
+        "date": "2026-12-04T23:00:00.000Z",
         "away": {
           "team": "Jacksonville State",
           "manager": "adam",
@@ -12318,9 +12318,9 @@
           "spread": -13.5,
           "favorite": "Liberty",
           "formatted": "Liberty -13.5",
-          "overUnder": 52.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "overUnder": 51.5,
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12353,8 +12353,42 @@
           "favorite": "Boise State",
           "formatted": "Boise State -16.5",
           "overUnder": 57.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
+          "closed": false
+        }
+      },
+      {
+        "key": "0|14",
+        "id": 401874049,
+        "week": 14,
+        "seasonType": "regular",
+        "date": "2026-12-05T02:00:00.000Z",
+        "away": {
+          "team": "North Dakota State",
+          "manager": "adam",
+          "tier": "g5",
+          "conf": "Mountain West",
+          "draft": "North Dakota State Bison"
+        },
+        "home": {
+          "team": "New Mexico",
+          "manager": "leandro",
+          "tier": "g5",
+          "conf": "Mountain West",
+          "draft": "New Mexico Lobos"
+        },
+        "neutral": false,
+        "h2h": true,
+        "sameManager": false,
+        "stakes": 2,
+        "spread": {
+          "spread": -7,
+          "favorite": "New Mexico",
+          "formatted": "New Mexico -7",
+          "overUnder": 39.5,
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12383,12 +12417,12 @@
         "sameManager": false,
         "stakes": 2,
         "spread": {
-          "spread": 7,
+          "spread": 7.5,
           "favorite": "Toledo",
-          "formatted": "Toledo -7",
+          "formatted": "Toledo -7.5",
           "overUnder": 49.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12421,8 +12455,8 @@
           "favorite": "Miami",
           "formatted": "Miami -3",
           "overUnder": 58.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12454,9 +12488,9 @@
           "spread": 13.5,
           "favorite": "Indiana",
           "formatted": "Indiana -13.5",
-          "overUnder": 39.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "overUnder": 38.5,
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       },
@@ -12488,9 +12522,9 @@
           "spread": -7.5,
           "favorite": "UTSA",
           "formatted": "UTSA -7.5",
-          "overUnder": 53.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-11-29T16:57:46.134Z",
+          "overUnder": 54.5,
+          "provider": "DraftKings",
+          "seenAt": "2026-11-30T08:30:39.919Z",
           "closed": false
         }
       }
