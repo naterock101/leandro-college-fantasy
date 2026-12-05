@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T23:17:21.221Z",
+  "generatedAt": "2026-12-05T04:13:19.433Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": false,
-  "linesFetchedAt": "2026-12-04T23:17:19.236Z",
+  "linesFetchedAt": "2026-12-05T04:13:17.847Z",
   "standings": [
     {
       "manager": "adam",
-      "points": 199,
-      "wins": 84,
+      "points": 201,
+      "wins": 85,
       "losses": 36,
-      "remaining": 4,
+      "remaining": 3,
       "ceiling": 207,
       "collisionLoss": 0,
       "teams": {
@@ -77,10 +77,10 @@
           "draft": "Jacksonville State Gamecocks",
           "conf": "Conference USA",
           "tier": "g5",
-          "wins": 9,
+          "wins": 10,
           "losses": 3,
-          "points": 18,
-          "remaining": 1,
+          "points": 20,
+          "remaining": 0,
           "ceiling": 20
         },
         "Buffalo": {
@@ -859,9 +859,9 @@
       "manager": "steve",
       "points": 161,
       "wins": 67,
-      "losses": 52,
-      "remaining": 2,
-      "ceiling": 165,
+      "losses": 53,
+      "remaining": 1,
+      "ceiling": 163,
       "collisionLoss": 0,
       "teams": {
         "SMU": {
@@ -925,10 +925,10 @@
           "conf": "Conference USA",
           "tier": "g5",
           "wins": 11,
-          "losses": 1,
+          "losses": 2,
           "points": 22,
-          "remaining": 1,
-          "ceiling": 24
+          "remaining": 0,
+          "ceiling": 22
         },
         "Miami (OH)": {
           "team": "Miami (OH)",
@@ -980,23 +980,23 @@
   "projection": {
     "key": "0|14",
     "label": "Week 14",
-    "games": 9,
-    "projected": 9,
+    "games": 8,
+    "projected": 8,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
     "modelled": 0,
     "managers": {
       "adam": {
-        "wins": 85,
-        "losses": 39,
-        "points": 201,
+        "wins": 86,
+        "losses": 38,
+        "points": 203,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 2.7,
-        "expectedPoints": 201.7,
-        "expectedWins": 85.4,
-        "expectedLosses": 38.6,
+        "expectedGained": 2.4,
+        "expectedPoints": 203.4,
+        "expectedWins": 86.2,
+        "expectedLosses": 37.8,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1006,8 +1006,8 @@
         "points": 197,
         "gained": 6,
         "rankDelta": 0,
-        "expectedGained": 3.9,
-        "expectedPoints": 194.9,
+        "expectedGained": 4,
+        "expectedPoints": 195,
         "expectedWins": 79.4,
         "expectedLosses": 43.6,
         "expectedRankDelta": 0,
@@ -1032,8 +1032,8 @@
         "points": 174,
         "gained": 0,
         "rankDelta": 0,
-        "expectedGained": 0.9,
-        "expectedPoints": 174.9,
+        "expectedGained": 0.8,
+        "expectedPoints": 174.8,
         "expectedWins": 71.3,
         "expectedLosses": 49.7,
         "expectedRankDelta": 0,
@@ -1079,29 +1079,29 @@
         "modelled": 0
       },
       "steve": {
-        "wins": 68,
-        "losses": 52,
-        "points": 163,
-        "gained": 2,
+        "wins": 67,
+        "losses": 53,
+        "points": 161,
+        "gained": 0,
         "rankDelta": 0,
-        "expectedGained": 1.6,
-        "expectedPoints": 162.6,
-        "expectedWins": 67.8,
-        "expectedLosses": 52.2,
+        "expectedGained": 0,
+        "expectedPoints": 161,
+        "expectedWins": 67,
+        "expectedLosses": 53,
         "expectedRankDelta": 0,
         "modelled": 0
       }
     }
   },
   "luck": {
-    "games": 694,
+    "games": 695,
     "unpriced": 0,
     "managers": {
       "adam": {
-        "games": 120,
-        "actual": 199,
-        "expected": 185.4,
-        "delta": 13.6
+        "games": 121,
+        "actual": 201,
+        "expected": 185.8,
+        "delta": 15.2
       },
       "charlie": {
         "games": 120,
@@ -1140,10 +1140,10 @@
         "delta": -11.8
       },
       "steve": {
-        "games": 119,
+        "games": 120,
         "actual": 161,
-        "expected": 170.7,
-        "delta": -9.7
+        "expected": 172.3,
+        "delta": -11.3
       }
     }
   },
@@ -12091,6 +12091,395 @@
           }
         }
       }
+    },
+    {
+      "key": "0|14",
+      "label": "Week 14",
+      "seasonType": "regular",
+      "week": 14,
+      "games": 1,
+      "scheduled": 9,
+      "delta": {
+        "nathan": 0,
+        "tconn": 0,
+        "leandro": 0,
+        "charlie": 0,
+        "steve": 0,
+        "devish": 0,
+        "adam": 2,
+        "clint": 0
+      },
+      "cumulative": {
+        "nathan": {
+          "points": 175,
+          "wins": 72,
+          "losses": 48,
+          "expectedWins": 71,
+          "expectedLosses": 49,
+          "priced": 120,
+          "pricedWins": 72,
+          "expectedPoints": 172.5,
+          "pricedPoints": 175
+        },
+        "tconn": {
+          "points": 168,
+          "wins": 67,
+          "losses": 53,
+          "expectedWins": 67.6,
+          "expectedLosses": 52.4,
+          "priced": 120,
+          "pricedWins": 67,
+          "expectedPoints": 169.8,
+          "pricedPoints": 168
+        },
+        "leandro": {
+          "points": 164,
+          "wins": 65,
+          "losses": 55,
+          "expectedWins": 70,
+          "expectedLosses": 50,
+          "priced": 120,
+          "pricedWins": 65,
+          "expectedPoints": 175.8,
+          "pricedPoints": 164
+        },
+        "charlie": {
+          "points": 191,
+          "wins": 78,
+          "losses": 42,
+          "expectedWins": 75.7,
+          "expectedLosses": 44.3,
+          "priced": 120,
+          "pricedWins": 78,
+          "expectedPoints": 185.7,
+          "pricedPoints": 191
+        },
+        "steve": {
+          "points": 161,
+          "wins": 67,
+          "losses": 53,
+          "expectedWins": 70.4,
+          "expectedLosses": 49.6,
+          "priced": 120,
+          "pricedWins": 67,
+          "expectedPoints": 172.3,
+          "pricedPoints": 161
+        },
+        "devish": {
+          "points": 174,
+          "wins": 71,
+          "losses": 49,
+          "expectedWins": 67.2,
+          "expectedLosses": 52.8,
+          "priced": 120,
+          "pricedWins": 71,
+          "expectedPoints": 164.6,
+          "pricedPoints": 174
+        },
+        "adam": {
+          "points": 201,
+          "wins": 85,
+          "losses": 36,
+          "expectedWins": 76.5,
+          "expectedLosses": 44.5,
+          "priced": 121,
+          "pricedWins": 85,
+          "expectedPoints": 185.8,
+          "pricedPoints": 201
+        },
+        "clint": {
+          "points": 169,
+          "wins": 69,
+          "losses": 51,
+          "expectedWins": 69.5,
+          "expectedLosses": 50.5,
+          "priced": 120,
+          "pricedWins": 69,
+          "expectedPoints": 167.6,
+          "pricedPoints": 169
+        }
+      },
+      "weekly": {
+        "nathan": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 1,
+          "collisionLoss": 0,
+          "ceiling": 3,
+          "slatePriced": 1,
+          "slateExpectedWins": 0.6,
+          "slateExpectedLosses": 0.4,
+          "slateExpectedPoints": 1.7,
+          "slateGames": 1,
+          "teams": {
+            "Miami": "-"
+          },
+          "games": {
+            "Miami": [
+              {
+                "opp": "Wake Forest"
+              }
+            ]
+          }
+        },
+        "tconn": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 2,
+          "collisionLoss": 0,
+          "ceiling": 5,
+          "slatePriced": 2,
+          "slateExpectedWins": 1.2,
+          "slateExpectedLosses": 0.8,
+          "slateExpectedPoints": 2.8,
+          "slateGames": 2,
+          "teams": {
+            "Texas Tech": "-",
+            "Toledo": "-"
+          },
+          "games": {
+            "Texas Tech": [
+              {
+                "opp": "Utah"
+              }
+            ],
+            "Toledo": [
+              {
+                "opp": "Buffalo"
+              }
+            ]
+          }
+        },
+        "leandro": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 2,
+          "collisionLoss": 0,
+          "ceiling": 5,
+          "slatePriced": 2,
+          "slateExpectedWins": 1.6,
+          "slateExpectedLosses": 0.4,
+          "slateExpectedPoints": 4,
+          "slateGames": 2,
+          "teams": {
+            "Indiana": "-",
+            "New Mexico": "-"
+          },
+          "games": {
+            "Indiana": [
+              {
+                "opp": "UCLA"
+              }
+            ],
+            "New Mexico": [
+              {
+                "opp": "North Dakota State"
+              }
+            ]
+          }
+        },
+        "charlie": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 3,
+          "collisionLoss": 0,
+          "ceiling": 8,
+          "slatePriced": 3,
+          "slateExpectedWins": 1.4,
+          "slateExpectedLosses": 1.6,
+          "slateExpectedPoints": 4,
+          "slateGames": 3,
+          "teams": {
+            "Utah": "-",
+            "Georgia": "-",
+            "San Diego State": "-"
+          },
+          "games": {
+            "Utah": [
+              {
+                "opp": "Texas Tech"
+              }
+            ],
+            "Georgia": [
+              {
+                "opp": "Texas"
+              }
+            ],
+            "San Diego State": [
+              {
+                "opp": "Boise State",
+                "away": true
+              }
+            ]
+          }
+        },
+        "steve": {
+          "points": 0,
+          "wins": 0,
+          "losses": 1,
+          "expectedWins": 0.8,
+          "expectedLosses": 0.2,
+          "priced": 1,
+          "pricedWins": 0,
+          "expectedPoints": 1.6,
+          "pricedPoints": 0,
+          "remaining": 0,
+          "collisionLoss": 0,
+          "ceiling": 0,
+          "slatePriced": 1,
+          "slateExpectedWins": 0.8,
+          "slateExpectedLosses": 0.2,
+          "slateExpectedPoints": 1.6,
+          "slateGames": 1,
+          "teams": {
+            "Liberty": "L"
+          },
+          "games": {
+            "Liberty": [
+              {
+                "opp": "Jacksonville State",
+                "score": "17-20"
+              }
+            ]
+          }
+        },
+        "devish": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 1,
+          "collisionLoss": 0,
+          "ceiling": 3,
+          "slatePriced": 1,
+          "slateExpectedWins": 0.3,
+          "slateExpectedLosses": 0.7,
+          "slateExpectedPoints": 0.8,
+          "slateGames": 1,
+          "teams": {
+            "Texas": "-"
+          },
+          "games": {
+            "Texas": [
+              {
+                "opp": "Georgia"
+              }
+            ]
+          }
+        },
+        "adam": {
+          "points": 2,
+          "wins": 1,
+          "losses": 0,
+          "expectedWins": 0.2,
+          "expectedLosses": 0.8,
+          "priced": 1,
+          "pricedWins": 1,
+          "expectedPoints": 0.4,
+          "pricedPoints": 2,
+          "remaining": 3,
+          "collisionLoss": 0,
+          "ceiling": 8,
+          "slatePriced": 4,
+          "slateExpectedWins": 1.4,
+          "slateExpectedLosses": 2.6,
+          "slateExpectedPoints": 2.7,
+          "slateGames": 4,
+          "teams": {
+            "UTSA": "-",
+            "Jacksonville State": "W",
+            "Buffalo": "-",
+            "North Dakota State": "-"
+          },
+          "games": {
+            "UTSA": [
+              {
+                "opp": "North Texas"
+              }
+            ],
+            "Jacksonville State": [
+              {
+                "opp": "Liberty",
+                "away": true,
+                "score": "20-17"
+              }
+            ],
+            "Buffalo": [
+              {
+                "opp": "Toledo"
+              }
+            ],
+            "North Dakota State": [
+              {
+                "opp": "New Mexico",
+                "away": true
+              }
+            ]
+          }
+        },
+        "clint": {
+          "points": 0,
+          "wins": 0,
+          "losses": 0,
+          "expectedWins": 0,
+          "expectedLosses": 0,
+          "priced": 0,
+          "pricedWins": 0,
+          "expectedPoints": 0,
+          "pricedPoints": 0,
+          "remaining": 1,
+          "collisionLoss": 0,
+          "ceiling": 2,
+          "slatePriced": 1,
+          "slateExpectedWins": 0.9,
+          "slateExpectedLosses": 0.1,
+          "slateExpectedPoints": 1.8,
+          "slateGames": 1,
+          "teams": {
+            "Boise State": "-"
+          },
+          "games": {
+            "Boise State": [
+              {
+                "opp": "San Diego State"
+              }
+            ]
+          }
+        }
+      }
     }
   ],
   "awards": [
@@ -12207,14 +12596,14 @@
       "holders": [
         {
           "manager": "adam",
-          "value": 13.6,
-          "detail": "Through week 13"
+          "value": 15.2,
+          "detail": "Through week 14"
         }
       ],
       "runnerUp": {
         "manager": "devish",
         "value": 9.4,
-        "detail": "Through week 13"
+        "detail": "Through week 14"
       },
       "changed": false
     }
@@ -12281,46 +12670,12 @@
         "sameManager": false,
         "stakes": 3,
         "spread": {
-          "spread": -7.5,
+          "spread": -8.5,
           "favorite": "Georgia",
-          "formatted": "Georgia -7.5",
+          "formatted": "Georgia -8.5",
           "overUnder": 43.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "0|14",
-        "id": 401869535,
-        "week": 14,
-        "seasonType": "regular",
-        "date": "2026-12-04T23:00:00.000Z",
-        "away": {
-          "team": "Jacksonville State",
-          "manager": "adam",
-          "tier": "g5",
-          "conf": "Conference USA",
-          "draft": "Jacksonville State Gamecocks"
-        },
-        "home": {
-          "team": "Liberty",
-          "manager": "steve",
-          "tier": "g5",
-          "conf": "Conference USA",
-          "draft": "Liberty Flames"
-        },
-        "neutral": false,
-        "h2h": true,
-        "sameManager": false,
-        "stakes": 2,
-        "spread": {
-          "spread": -12.5,
-          "favorite": "Liberty",
-          "formatted": "Liberty -12.5",
-          "overUnder": 50.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
+          "seenAt": "2026-12-05T04:13:17.847Z",
           "closed": false
         }
       },
@@ -12421,8 +12776,8 @@
           "favorite": "Toledo",
           "formatted": "Toledo -7.5",
           "overUnder": 49.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-05T04:13:17.847Z",
           "closed": false
         }
       },
@@ -12455,8 +12810,8 @@
           "favorite": "Miami",
           "formatted": "Miami -3",
           "overUnder": 57.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-05T04:13:17.847Z",
           "closed": false
         }
       },
@@ -12489,8 +12844,8 @@
           "favorite": "Indiana",
           "formatted": "Indiana -14",
           "overUnder": 38.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-05T04:13:17.847Z",
           "closed": false
         }
       },
@@ -12523,8 +12878,8 @@
           "favorite": "UTSA",
           "formatted": "UTSA -4.5",
           "overUnder": 57.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-04T23:17:19.236Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-05T04:13:17.847Z",
           "closed": false
         }
       }
