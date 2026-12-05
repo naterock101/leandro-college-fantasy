@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05T17:15:24.599Z",
+  "generatedAt": "2026-12-05T22:38:16.657Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": false,
-  "linesFetchedAt": "2026-12-05T17:15:14.905Z",
+  "linesFetchedAt": "2026-12-05T22:38:15.846Z",
   "standings": [
     {
       "manager": "adam",
       "points": 201,
       "wins": 85,
-      "losses": 37,
-      "remaining": 2,
-      "ceiling": 205,
+      "losses": 38,
+      "remaining": 1,
+      "ceiling": 203,
       "collisionLoss": 0,
       "teams": {
         "Virginia Tech": {
@@ -89,10 +89,10 @@
           "conf": "Mid-American",
           "tier": "g5",
           "wins": 9,
-          "losses": 3,
+          "losses": 4,
           "points": 18,
-          "remaining": 1,
-          "ceiling": 20
+          "remaining": 0,
+          "ceiling": 18
         },
         "North Dakota State": {
           "team": "North Dakota State",
@@ -254,9 +254,9 @@
       "manager": "nathan",
       "points": 175,
       "wins": 72,
-      "losses": 48,
-      "remaining": 1,
-      "ceiling": 178,
+      "losses": 49,
+      "remaining": 0,
+      "ceiling": 175,
       "collisionLoss": 0,
       "teams": {
         "Miami": {
@@ -265,10 +265,10 @@
           "conf": "ACC",
           "tier": "p4",
           "wins": 11,
-          "losses": 1,
+          "losses": 2,
           "points": 33,
-          "remaining": 1,
-          "ceiling": 36
+          "remaining": 0,
+          "ceiling": 33
         },
         "Iowa": {
           "team": "Iowa",
@@ -615,10 +615,10 @@
     },
     {
       "manager": "tconn",
-      "points": 168,
-      "wins": 67,
+      "points": 170,
+      "wins": 68,
       "losses": 54,
-      "remaining": 1,
+      "remaining": 0,
       "ceiling": 170,
       "collisionLoss": 0,
       "teams": {
@@ -693,10 +693,10 @@
           "draft": "Toledo Rockets",
           "conf": "Mid-American",
           "tier": "g5",
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
-          "points": 20,
-          "remaining": 1,
+          "points": 22,
+          "remaining": 0,
           "ceiling": 22
         },
         "Hawai'i": {
@@ -980,8 +980,8 @@
   "projection": {
     "key": "0|14",
     "label": "Week 14",
-    "games": 5,
-    "projected": 5,
+    "games": 3,
+    "projected": 3,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -993,10 +993,10 @@
         "points": 203,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 1.8,
-        "expectedPoints": 202.8,
-        "expectedWins": 85.9,
-        "expectedLosses": 38.1,
+        "expectedGained": 1.2,
+        "expectedPoints": 202.2,
+        "expectedWins": 85.6,
+        "expectedLosses": 38.4,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1014,15 +1014,15 @@
         "modelled": 0
       },
       "nathan": {
-        "wins": 73,
-        "losses": 48,
-        "points": 178,
-        "gained": 3,
+        "wins": 72,
+        "losses": 49,
+        "points": 175,
+        "gained": 0,
         "rankDelta": 0,
-        "expectedGained": 1.7,
-        "expectedPoints": 176.7,
-        "expectedWins": 72.6,
-        "expectedLosses": 48.4,
+        "expectedGained": 0,
+        "expectedPoints": 175,
+        "expectedWins": 72,
+        "expectedLosses": 49,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1056,12 +1056,12 @@
         "wins": 68,
         "losses": 54,
         "points": 170,
-        "gained": 2,
+        "gained": 0,
         "rankDelta": 0,
-        "expectedGained": 1.4,
-        "expectedPoints": 169.4,
-        "expectedWins": 67.7,
-        "expectedLosses": 54.3,
+        "expectedGained": 0,
+        "expectedPoints": 170,
+        "expectedWins": 68,
+        "expectedLosses": 54,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1094,14 +1094,14 @@
     }
   },
   "luck": {
-    "games": 698,
+    "games": 700,
     "unpriced": 0,
     "managers": {
       "adam": {
-        "games": 122,
+        "games": 123,
         "actual": 201,
-        "expected": 186.2,
-        "delta": 14.8
+        "expected": 186.8,
+        "delta": 14.2
       },
       "charlie": {
         "games": 122,
@@ -1110,10 +1110,10 @@
         "delta": 6.5
       },
       "nathan": {
-        "games": 120,
+        "games": 121,
         "actual": 175,
-        "expected": 172.5,
-        "delta": 2.5
+        "expected": 174.3,
+        "delta": 0.7
       },
       "devish": {
         "games": 120,
@@ -1128,10 +1128,10 @@
         "delta": 1.6
       },
       "tconn": {
-        "games": 121,
-        "actual": 168,
-        "expected": 171.2,
-        "delta": -3.2
+        "games": 122,
+        "actual": 170,
+        "expected": 172.6,
+        "delta": -2.6
       },
       "leandro": {
         "games": 121,
@@ -12097,11 +12097,11 @@
       "label": "Week 14",
       "seasonType": "regular",
       "week": 14,
-      "games": 4,
+      "games": 6,
       "scheduled": 9,
       "delta": {
         "nathan": 0,
-        "tconn": 0,
+        "tconn": 2,
         "leandro": 2,
         "charlie": 3,
         "steve": 0,
@@ -12113,24 +12113,24 @@
         "nathan": {
           "points": 175,
           "wins": 72,
-          "losses": 48,
-          "expectedWins": 71,
-          "expectedLosses": 49,
-          "priced": 120,
+          "losses": 49,
+          "expectedWins": 71.5,
+          "expectedLosses": 49.5,
+          "priced": 121,
           "pricedWins": 72,
-          "expectedPoints": 172.5,
+          "expectedPoints": 174.3,
           "pricedPoints": 175
         },
         "tconn": {
-          "points": 168,
-          "wins": 67,
+          "points": 170,
+          "wins": 68,
           "losses": 54,
-          "expectedWins": 68,
-          "expectedLosses": 53,
-          "priced": 121,
-          "pricedWins": 67,
-          "expectedPoints": 171.2,
-          "pricedPoints": 168
+          "expectedWins": 68.7,
+          "expectedLosses": 53.3,
+          "priced": 122,
+          "pricedWins": 68,
+          "expectedPoints": 172.6,
+          "pricedPoints": 170
         },
         "leandro": {
           "points": 166,
@@ -12179,12 +12179,12 @@
         "adam": {
           "points": 201,
           "wins": 85,
-          "losses": 37,
-          "expectedWins": 76.8,
-          "expectedLosses": 45.2,
-          "priced": 122,
+          "losses": 38,
+          "expectedWins": 77.1,
+          "expectedLosses": 45.9,
+          "priced": 123,
           "pricedWins": 85,
-          "expectedPoints": 186.2,
+          "expectedPoints": 186.8,
           "pricedPoints": 201
         },
         "clint": {
@@ -12203,43 +12203,44 @@
         "nathan": {
           "points": 0,
           "wins": 0,
-          "losses": 0,
-          "expectedWins": 0,
-          "expectedLosses": 0,
-          "priced": 0,
+          "losses": 1,
+          "expectedWins": 0.6,
+          "expectedLosses": 0.4,
+          "priced": 1,
           "pricedWins": 0,
-          "expectedPoints": 0,
+          "expectedPoints": 1.7,
           "pricedPoints": 0,
-          "remaining": 1,
+          "remaining": 0,
           "collisionLoss": 0,
-          "ceiling": 3,
+          "ceiling": 0,
           "slatePriced": 1,
           "slateExpectedWins": 0.6,
           "slateExpectedLosses": 0.4,
           "slateExpectedPoints": 1.7,
           "slateGames": 1,
           "teams": {
-            "Miami": "-"
+            "Miami": "L"
           },
           "games": {
             "Miami": [
               {
-                "opp": "Wake Forest"
+                "opp": "Wake Forest",
+                "score": "31-34"
               }
             ]
           }
         },
         "tconn": {
-          "points": 0,
-          "wins": 0,
+          "points": 2,
+          "wins": 1,
           "losses": 1,
-          "expectedWins": 0.5,
-          "expectedLosses": 0.5,
-          "priced": 1,
-          "pricedWins": 0,
-          "expectedPoints": 1.4,
-          "pricedPoints": 0,
-          "remaining": 1,
+          "expectedWins": 1.2,
+          "expectedLosses": 0.8,
+          "priced": 2,
+          "pricedWins": 1,
+          "expectedPoints": 2.8,
+          "pricedPoints": 2,
+          "remaining": 0,
           "collisionLoss": 0,
           "ceiling": 2,
           "slatePriced": 2,
@@ -12249,7 +12250,7 @@
           "slateGames": 2,
           "teams": {
             "Texas Tech": "L",
-            "Toledo": "-"
+            "Toledo": "W"
           },
           "games": {
             "Texas Tech": [
@@ -12260,7 +12261,8 @@
             ],
             "Toledo": [
               {
-                "opp": "Buffalo"
+                "opp": "Buffalo",
+                "score": "17-16"
               }
             ]
           }
@@ -12407,16 +12409,16 @@
         "adam": {
           "points": 2,
           "wins": 1,
-          "losses": 1,
-          "expectedWins": 0.4,
-          "expectedLosses": 1.6,
-          "priced": 2,
+          "losses": 2,
+          "expectedWins": 0.7,
+          "expectedLosses": 2.3,
+          "priced": 3,
           "pricedWins": 1,
-          "expectedPoints": 0.9,
+          "expectedPoints": 1.5,
           "pricedPoints": 2,
-          "remaining": 2,
+          "remaining": 1,
           "collisionLoss": 0,
-          "ceiling": 6,
+          "ceiling": 4,
           "slatePriced": 4,
           "slateExpectedWins": 1.4,
           "slateExpectedLosses": 2.6,
@@ -12425,7 +12427,7 @@
           "teams": {
             "UTSA": "-",
             "Jacksonville State": "W",
-            "Buffalo": "-",
+            "Buffalo": "L",
             "North Dakota State": "L"
           },
           "games": {
@@ -12443,7 +12445,8 @@
             ],
             "Buffalo": [
               {
-                "opp": "Toledo"
+                "opp": "Toledo",
+                "score": "16-17"
               }
             ],
             "North Dakota State": [
@@ -12602,7 +12605,7 @@
       "holders": [
         {
           "manager": "adam",
-          "value": 14.8,
+          "value": 14.2,
           "detail": "Through week 14"
         }
       ],
@@ -12653,74 +12656,6 @@
       },
       {
         "key": "0|14",
-        "id": 401869536,
-        "week": 14,
-        "seasonType": "regular",
-        "date": "2026-12-05T17:00:00.000Z",
-        "away": {
-          "team": "Toledo",
-          "manager": "tconn",
-          "tier": "g5",
-          "conf": "Mid-American",
-          "draft": "Toledo Rockets"
-        },
-        "home": {
-          "team": "Buffalo",
-          "manager": "adam",
-          "tier": "g5",
-          "conf": "Mid-American",
-          "draft": "Buffalo Bulls"
-        },
-        "neutral": true,
-        "h2h": true,
-        "sameManager": false,
-        "stakes": 2,
-        "spread": {
-          "spread": 7.5,
-          "favorite": "Toledo",
-          "formatted": "Toledo -7.5",
-          "overUnder": 49.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-05T04:13:17.847Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "0|14",
-        "id": 401858318,
-        "week": 14,
-        "seasonType": "regular",
-        "date": "2026-12-05T17:00:00.000Z",
-        "away": {
-          "team": "Wake Forest",
-          "manager": null,
-          "tier": null,
-          "conf": null,
-          "draft": "Wake Forest"
-        },
-        "home": {
-          "team": "Miami",
-          "manager": "nathan",
-          "tier": "p4",
-          "conf": "ACC",
-          "draft": "Miami Hurricanes"
-        },
-        "neutral": true,
-        "h2h": false,
-        "sameManager": false,
-        "stakes": 3,
-        "spread": {
-          "spread": -3,
-          "favorite": "Miami",
-          "formatted": "Miami -3",
-          "overUnder": 58.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-05T07:26:48.358Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "0|14",
         "id": 401869534,
         "week": 14,
         "seasonType": "regular",
@@ -12747,9 +12682,9 @@
           "spread": -14,
           "favorite": "Indiana",
           "formatted": "Indiana -14",
-          "overUnder": 39.5,
+          "overUnder": 40.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-05T17:15:14.905Z",
+          "seenAt": "2026-12-05T22:38:15.846Z",
           "closed": false
         }
       },
