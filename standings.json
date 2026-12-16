@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T03:45:28.542Z",
+  "generatedAt": "2026-12-16T18:57:48.133Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": true,
-  "linesFetchedAt": "2026-12-16T03:45:26.174Z",
+  "linesFetchedAt": "2026-12-16T18:57:46.102Z",
   "standings": [
     {
       "manager": "adam",
       "points": 203,
       "wins": 86,
-      "losses": 38,
-      "remaining": 9,
-      "ceiling": 222,
+      "losses": 39,
+      "remaining": 8,
+      "ceiling": 220,
       "collisionLoss": 2,
       "teams": {
         "Virginia Tech": {
@@ -89,10 +89,10 @@
           "conf": "Mid-American",
           "tier": "g5",
           "wins": 9,
-          "losses": 4,
+          "losses": 5,
           "points": 18,
-          "remaining": 1,
-          "ceiling": 20
+          "remaining": 0,
+          "ceiling": 18
         },
         "North Dakota State": {
           "team": "North Dakota State",
@@ -980,8 +980,8 @@
   "projection": {
     "key": "1|01",
     "label": "Postseason 1",
-    "games": 36,
-    "projected": 36,
+    "games": 35,
+    "projected": 35,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -993,10 +993,10 @@
         "points": 212,
         "gained": 9,
         "rankDelta": 0,
-        "expectedGained": 10,
-        "expectedPoints": 213,
-        "expectedWins": 90.3,
-        "expectedLosses": 42.7,
+        "expectedGained": 9.6,
+        "expectedPoints": 212.6,
+        "expectedWins": 90.1,
+        "expectedLosses": 42.9,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1071,8 +1071,8 @@
         "points": 175,
         "gained": 5,
         "rankDelta": -1,
-        "expectedGained": 8.7,
-        "expectedPoints": 178.7,
+        "expectedGained": 8.6,
+        "expectedPoints": 178.6,
         "expectedWins": 71.3,
         "expectedLosses": 57.7,
         "expectedRankDelta": 1,
@@ -1094,14 +1094,14 @@
     }
   },
   "luck": {
-    "games": 705,
+    "games": 706,
     "unpriced": 0,
     "managers": {
       "adam": {
-        "games": 124,
+        "games": 125,
         "actual": 203,
-        "expected": 188,
-        "delta": 15
+        "expected": 188.4,
+        "delta": 14.6
       },
       "charlie": {
         "games": 124,
@@ -12795,7 +12795,7 @@
       "label": "Postseason 1",
       "seasonType": "postseason",
       "week": 1,
-      "games": 1,
+      "games": 2,
       "scheduled": 37,
       "delta": {
         "nathan": 0,
@@ -12877,12 +12877,12 @@
         "adam": {
           "points": 203,
           "wins": 86,
-          "losses": 38,
-          "expectedWins": 77.7,
-          "expectedLosses": 46.3,
-          "priced": 124,
+          "losses": 39,
+          "expectedWins": 77.8,
+          "expectedLosses": 47.2,
+          "priced": 125,
           "pricedWins": 86,
-          "expectedPoints": 188,
+          "expectedPoints": 188.4,
           "pricedPoints": 203
         },
         "clint": {
@@ -12986,7 +12986,7 @@
           "slatePriced": 7,
           "slateExpectedWins": 3.3,
           "slateExpectedLosses": 3.7,
-          "slateExpectedPoints": 8.7,
+          "slateExpectedPoints": 8.6,
           "slateGames": 7,
           "teams": {
             "Virginia": "-",
@@ -13112,7 +13112,7 @@
           "slatePriced": 6,
           "slateExpectedWins": 3,
           "slateExpectedLosses": 3,
-          "slateExpectedPoints": 6.4,
+          "slateExpectedPoints": 6.3,
           "slateGames": 6,
           "teams": {
             "Pittsburgh": "-",
@@ -13289,16 +13289,16 @@
         "adam": {
           "points": 0,
           "wins": 0,
-          "losses": 0,
-          "expectedWins": 0,
-          "expectedLosses": 0,
-          "priced": 0,
+          "losses": 1,
+          "expectedWins": 0.2,
+          "expectedLosses": 0.8,
+          "priced": 1,
           "pricedWins": 0,
-          "expectedPoints": 0,
+          "expectedPoints": 0.3,
           "pricedPoints": 0,
-          "remaining": 9,
+          "remaining": 8,
           "collisionLoss": 2,
-          "ceiling": 19,
+          "ceiling": 17,
           "slatePriced": 9,
           "slateExpectedWins": 4.3,
           "slateExpectedLosses": 4.7,
@@ -13310,7 +13310,7 @@
             "Ole Miss": "-",
             "UTSA": "-",
             "Jacksonville State": "-",
-            "Buffalo": "-",
+            "Buffalo": "L",
             "North Dakota State": "-",
             "Fresno State": "-",
             "Louisiana": "-"
@@ -13343,7 +13343,8 @@
             ],
             "Buffalo": [
               {
-                "opp": "North Texas"
+                "opp": "North Texas",
+                "score": "35-44"
               }
             ],
             "North Dakota State": [
@@ -13534,7 +13535,7 @@
       "holders": [
         {
           "manager": "adam",
-          "value": 15,
+          "value": 14.6,
           "detail": "Through postseason 1"
         }
       ],
@@ -13577,9 +13578,9 @@
           "spread": 1.5,
           "favorite": "Indiana",
           "formatted": "Indiana -1.5",
-          "overUnder": 44.5,
+          "overUnder": 43.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-16T03:45:26.174Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14019,9 +14020,9 @@
           "spread": 3,
           "favorite": "Liberty",
           "formatted": "Liberty -3",
-          "overUnder": 43.5,
+          "overUnder": 44.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-16T03:45:26.174Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14118,12 +14119,12 @@
         "sameManager": false,
         "stakes": 2,
         "spread": {
-          "spread": 3,
+          "spread": 3.5,
           "favorite": "Marshall",
-          "formatted": "Marshall -3",
+          "formatted": "Marshall -3.5",
           "overUnder": 48.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-15T05:14:32.086Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14186,12 +14187,12 @@
         "sameManager": false,
         "stakes": 3,
         "spread": {
-          "spread": -14,
+          "spread": -16.5,
           "favorite": "Alabama",
-          "formatted": "Alabama -14",
+          "formatted": "Alabama -16.5",
           "overUnder": 54.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-15T05:14:32.086Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14390,12 +14391,12 @@
         "sameManager": false,
         "stakes": 3,
         "spread": {
-          "spread": -2.5,
+          "spread": -3,
           "favorite": "Kentucky",
-          "formatted": "Kentucky -2.5",
+          "formatted": "Kentucky -3",
           "overUnder": 46.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-16T03:45:26.174Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14537,40 +14538,6 @@
       },
       {
         "key": "1|01",
-        "id": 401874404,
-        "week": 1,
-        "seasonType": "postseason",
-        "date": "2026-12-16T02:00:00.000Z",
-        "away": {
-          "team": "Buffalo",
-          "manager": "adam",
-          "tier": "g5",
-          "conf": "Mid-American",
-          "draft": "Buffalo Bulls"
-        },
-        "home": {
-          "team": "North Texas",
-          "manager": null,
-          "tier": null,
-          "conf": null,
-          "draft": "North Texas"
-        },
-        "neutral": true,
-        "h2h": false,
-        "sameManager": false,
-        "stakes": 2,
-        "spread": {
-          "spread": -13.5,
-          "favorite": "North Texas",
-          "formatted": "North Texas -13.5",
-          "overUnder": 56.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-16T03:45:26.174Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "1|01",
         "id": 401932016,
         "week": 1,
         "seasonType": "postseason",
@@ -14594,12 +14561,12 @@
         "sameManager": false,
         "stakes": 2,
         "spread": {
-          "spread": -4,
+          "spread": -3.5,
           "favorite": "Fresno State",
-          "formatted": "Fresno State -4",
-          "overUnder": 55.5,
+          "formatted": "Fresno State -3.5",
+          "overUnder": 56.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-16T03:45:26.174Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
@@ -14662,12 +14629,12 @@
         "sameManager": false,
         "stakes": 2,
         "spread": {
-          "spread": -7.5,
+          "spread": -10.5,
           "favorite": "Georgia Southern",
-          "formatted": "Georgia Southern -7.5",
-          "overUnder": 53.5,
+          "formatted": "Georgia Southern -10.5",
+          "overUnder": 52.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-15T05:14:32.086Z",
+          "seenAt": "2026-12-16T18:57:46.102Z",
           "closed": false
         }
       },
