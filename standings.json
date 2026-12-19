@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T19:51:05.513Z",
+  "generatedAt": "2026-12-19T22:31:05.073Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": true,
-  "linesFetchedAt": "2026-12-19T19:51:04.706Z",
+  "linesFetchedAt": "2026-12-19T22:30:59.515Z",
   "standings": [
     {
       "manager": "adam",
@@ -252,10 +252,10 @@
     },
     {
       "manager": "nathan",
-      "points": 175,
-      "wins": 72,
+      "points": 178,
+      "wins": 73,
       "losses": 49,
-      "remaining": 8,
+      "remaining": 7,
       "ceiling": 192,
       "collisionLoss": 2,
       "teams": {
@@ -275,10 +275,10 @@
           "draft": "Iowa Hawkeyes",
           "conf": "Big Ten",
           "tier": "p4",
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
-          "points": 30,
-          "remaining": 1,
+          "points": 33,
+          "remaining": 0,
           "ceiling": 33
         },
         "Arizona State": {
@@ -980,8 +980,8 @@
   "projection": {
     "key": "1|01",
     "label": "Postseason 1",
-    "games": 32,
-    "projected": 32,
+    "games": 31,
+    "projected": 31,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -1023,20 +1023,20 @@
         "expectedPoints": 184.5,
         "expectedWins": 75.3,
         "expectedLosses": 52.7,
-        "expectedRankDelta": 2,
+        "expectedRankDelta": 1,
         "modelled": 0
       },
       "nathan": {
-        "wins": 76,
-        "losses": 53,
-        "points": 184,
+        "wins": 77,
+        "losses": 52,
+        "points": 187,
         "gained": 9,
         "rankDelta": -1,
-        "expectedGained": 8.7,
-        "expectedPoints": 183.7,
-        "expectedWins": 75.7,
-        "expectedLosses": 53.3,
-        "expectedRankDelta": -1,
+        "expectedGained": 7.6,
+        "expectedPoints": 185.6,
+        "expectedWins": 76.3,
+        "expectedLosses": 52.7,
+        "expectedRankDelta": 0,
         "modelled": 0
       },
       "clint": {
@@ -1058,8 +1058,8 @@
         "points": 175,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 6,
-        "expectedPoints": 179,
+        "expectedGained": 5.9,
+        "expectedPoints": 178.9,
         "expectedWins": 71.4,
         "expectedLosses": 57.6,
         "expectedRankDelta": 0,
@@ -1094,7 +1094,7 @@
     }
   },
   "luck": {
-    "games": 710,
+    "games": 711,
     "unpriced": 0,
     "managers": {
       "adam": {
@@ -1110,10 +1110,10 @@
         "delta": 6.6
       },
       "nathan": {
-        "games": 121,
-        "actual": 175,
-        "expected": 174.3,
-        "delta": 0.7
+        "games": 122,
+        "actual": 178,
+        "expected": 175.5,
+        "delta": 2.5
       },
       "clint": {
         "games": 123,
@@ -12795,10 +12795,10 @@
       "label": "Postseason 1",
       "seasonType": "postseason",
       "week": 1,
-      "games": 6,
+      "games": 7,
       "scheduled": 38,
       "delta": {
-        "nathan": 0,
+        "nathan": 3,
         "tconn": 3,
         "leandro": 0,
         "charlie": 0,
@@ -12809,15 +12809,15 @@
       },
       "cumulative": {
         "nathan": {
-          "points": 175,
-          "wins": 72,
+          "points": 178,
+          "wins": 73,
           "losses": 49,
-          "expectedWins": 71.5,
-          "expectedLosses": 49.5,
-          "priced": 121,
-          "pricedWins": 72,
-          "expectedPoints": 174.3,
-          "pricedPoints": 175
+          "expectedWins": 71.9,
+          "expectedLosses": 50.1,
+          "priced": 122,
+          "pricedWins": 73,
+          "expectedPoints": 175.5,
+          "pricedPoints": 178
         },
         "tconn": {
           "points": 173,
@@ -12899,26 +12899,26 @@
       },
       "weekly": {
         "nathan": {
-          "points": 0,
-          "wins": 0,
+          "points": 3,
+          "wins": 1,
           "losses": 0,
-          "expectedWins": 0,
-          "expectedLosses": 0,
-          "priced": 0,
-          "pricedWins": 0,
-          "expectedPoints": 0,
-          "pricedPoints": 0,
-          "remaining": 8,
+          "expectedWins": 0.4,
+          "expectedLosses": 0.6,
+          "priced": 1,
+          "pricedWins": 1,
+          "expectedPoints": 1.2,
+          "pricedPoints": 3,
+          "remaining": 7,
           "collisionLoss": 2,
           "ceiling": 17,
           "slatePriced": 8,
           "slateExpectedWins": 3.7,
           "slateExpectedLosses": 4.3,
-          "slateExpectedPoints": 8.7,
+          "slateExpectedPoints": 8.8,
           "slateGames": 8,
           "teams": {
             "Miami": "-",
-            "Iowa": "-",
+            "Iowa": "W",
             "Arizona State": "-",
             "East Carolina": "-",
             "Western Michigan": "-",
@@ -12935,7 +12935,8 @@
             "Iowa": [
               {
                 "opp": "Tennessee",
-                "away": true
+                "away": true,
+                "score": "25-24"
               }
             ],
             "Arizona State": [
@@ -12986,7 +12987,7 @@
           "slatePriced": 7,
           "slateExpectedWins": 3.2,
           "slateExpectedLosses": 3.8,
-          "slateExpectedPoints": 8.5,
+          "slateExpectedPoints": 8.4,
           "slateGames": 7,
           "teams": {
             "Virginia": "-",
@@ -13623,12 +13624,12 @@
         "sameManager": false,
         "stakes": 3,
         "spread": {
-          "spread": -7.5,
+          "spread": -8.5,
           "favorite": "Miami",
-          "formatted": "Miami -7.5",
+          "formatted": "Miami -8.5",
           "overUnder": 61.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-19T19:51:04.706Z",
+          "seenAt": "2026-12-19T22:30:59.515Z",
           "closed": false
         }
       },
@@ -13830,9 +13831,9 @@
           "spread": -17.5,
           "favorite": "Georgia",
           "formatted": "Georgia -17.5",
-          "overUnder": 48.5,
+          "overUnder": 49.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-19T14:14:54.868Z",
+          "seenAt": "2026-12-19T22:30:59.515Z",
           "closed": false
         }
       },
@@ -14173,40 +14174,6 @@
           "overUnder": 44.5,
           "provider": "DraftKings",
           "seenAt": "2026-12-17T05:57:40.763Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "1|01",
-        "id": 401874296,
-        "week": 1,
-        "seasonType": "postseason",
-        "date": "2026-12-19T17:00:00.000Z",
-        "away": {
-          "team": "Iowa",
-          "manager": "nathan",
-          "tier": "p4",
-          "conf": "Big Ten",
-          "draft": "Iowa Hawkeyes"
-        },
-        "home": {
-          "team": "Tennessee",
-          "manager": null,
-          "tier": null,
-          "conf": null,
-          "draft": "Tennessee"
-        },
-        "neutral": false,
-        "h2h": false,
-        "sameManager": false,
-        "stakes": 3,
-        "spread": {
-          "spread": -3.5,
-          "favorite": "Tennessee",
-          "formatted": "Tennessee -3.5",
-          "overUnder": 36.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-19T14:14:54.868Z",
           "closed": false
         }
       },
@@ -14612,9 +14579,9 @@
           "spread": -14.5,
           "favorite": "South Carolina",
           "formatted": "South Carolina -14.5",
-          "overUnder": 45.5,
+          "overUnder": 46.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-15T05:14:32.086Z",
+          "seenAt": "2026-12-19T22:30:59.515Z",
           "closed": false
         }
       },
