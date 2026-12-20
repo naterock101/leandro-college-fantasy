@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T05:08:39.558Z",
+  "generatedAt": "2026-12-20T10:03:47.303Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": true,
-  "linesFetchedAt": "2026-12-20T05:08:38.406Z",
+  "linesFetchedAt": "2026-12-20T10:03:36.985Z",
   "standings": [
     {
       "manager": "adam",
@@ -134,8 +134,8 @@
       "points": 197,
       "wins": 80,
       "losses": 44,
-      "remaining": 6,
-      "ceiling": 209,
+      "remaining": 7,
+      "ceiling": 212,
       "collisionLoss": 2,
       "teams": {
         "Pittsburgh": {
@@ -168,8 +168,8 @@
           "wins": 13,
           "losses": 0,
           "points": 39,
-          "remaining": 0,
-          "ceiling": 39
+          "remaining": 1,
+          "ceiling": 42
         },
         "Georgia": {
           "team": "Georgia",
@@ -252,11 +252,11 @@
     },
     {
       "manager": "nathan",
-      "points": 178,
-      "wins": 73,
+      "points": 181,
+      "wins": 74,
       "losses": 49,
-      "remaining": 7,
-      "ceiling": 192,
+      "remaining": 8,
+      "ceiling": 198,
       "collisionLoss": 2,
       "teams": {
         "Miami": {
@@ -264,11 +264,11 @@
           "draft": "Miami Hurricanes",
           "conf": "ACC",
           "tier": "p4",
-          "wins": 11,
+          "wins": 12,
           "losses": 2,
-          "points": 33,
+          "points": 36,
           "remaining": 1,
-          "ceiling": 36
+          "ceiling": 39
         },
         "Iowa": {
           "team": "Iowa",
@@ -278,8 +278,8 @@
           "wins": 11,
           "losses": 2,
           "points": 33,
-          "remaining": 0,
-          "ceiling": 33
+          "remaining": 1,
+          "ceiling": 36
         },
         "Arizona State": {
           "team": "Arizona State",
@@ -376,8 +376,8 @@
       "points": 177,
       "wins": 72,
       "losses": 50,
-      "remaining": 6,
-      "ceiling": 189,
+      "remaining": 7,
+      "ceiling": 192,
       "collisionLoss": 2,
       "teams": {
         "Clemson": {
@@ -421,8 +421,8 @@
           "wins": 11,
           "losses": 3,
           "points": 33,
-          "remaining": 0,
-          "ceiling": 33
+          "remaining": 1,
+          "ceiling": 36
         },
         "Memphis": {
           "team": "Memphis",
@@ -617,9 +617,9 @@
       "manager": "tconn",
       "points": 173,
       "wins": 69,
-      "losses": 54,
-      "remaining": 6,
-      "ceiling": 188,
+      "losses": 55,
+      "remaining": 5,
+      "ceiling": 185,
       "collisionLoss": 0,
       "teams": {
         "Virginia": {
@@ -650,10 +650,10 @@
           "conf": "Big 12",
           "tier": "p4",
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "points": 33,
-          "remaining": 1,
-          "ceiling": 36
+          "remaining": 0,
+          "ceiling": 33
         },
         "Alabama": {
           "team": "Alabama",
@@ -980,10 +980,10 @@
   "projection": {
     "key": "1|01",
     "label": "Postseason 1",
-    "games": 30,
+    "games": 32,
     "projected": 30,
-    "unprojected": 0,
-    "unpriced": 0,
+    "unprojected": 2,
+    "unpriced": 2,
     "pickems": 0,
     "modelled": 0,
     "managers": {
@@ -1028,14 +1028,14 @@
       },
       "nathan": {
         "wins": 77,
-        "losses": 52,
+        "losses": 53,
         "points": 187,
-        "gained": 9,
+        "gained": 6,
         "rankDelta": -1,
-        "expectedGained": 7.6,
-        "expectedPoints": 185.6,
-        "expectedWins": 76.3,
-        "expectedLosses": 52.7,
+        "expectedGained": 6.2,
+        "expectedPoints": 187.2,
+        "expectedWins": 76.8,
+        "expectedLosses": 53.2,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1049,7 +1049,7 @@
         "expectedPoints": 178.8,
         "expectedWins": 72.7,
         "expectedLosses": 55.3,
-        "expectedRankDelta": -1,
+        "expectedRankDelta": 0,
         "modelled": 0
       },
       "tconn": {
@@ -1058,11 +1058,11 @@
         "points": 175,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 6,
-        "expectedPoints": 179,
-        "expectedWins": 71.4,
-        "expectedLosses": 57.6,
-        "expectedRankDelta": 1,
+        "expectedGained": 5.1,
+        "expectedPoints": 178.1,
+        "expectedWins": 71.1,
+        "expectedLosses": 57.9,
+        "expectedRankDelta": 0,
         "modelled": 0
       },
       "leandro": {
@@ -1094,7 +1094,7 @@
     }
   },
   "luck": {
-    "games": 712,
+    "games": 713,
     "unpriced": 0,
     "managers": {
       "adam": {
@@ -1110,10 +1110,10 @@
         "delta": 6.6
       },
       "nathan": {
-        "games": 122,
-        "actual": 178,
-        "expected": 175.5,
-        "delta": 2.5
+        "games": 123,
+        "actual": 181,
+        "expected": 177.7,
+        "delta": 3.3
       },
       "devish": {
         "games": 122,
@@ -1128,10 +1128,10 @@
         "delta": 1.6
       },
       "tconn": {
-        "games": 123,
+        "games": 124,
         "actual": 173,
-        "expected": 175.1,
-        "delta": -2.1
+        "expected": 176,
+        "delta": -3
       },
       "leandro": {
         "games": 124,
@@ -12795,10 +12795,10 @@
       "label": "Postseason 1",
       "seasonType": "postseason",
       "week": 1,
-      "games": 8,
-      "scheduled": 38,
+      "games": 9,
+      "scheduled": 41,
       "delta": {
-        "nathan": 3,
+        "nathan": 6,
         "tconn": 3,
         "leandro": 0,
         "charlie": 0,
@@ -12809,25 +12809,25 @@
       },
       "cumulative": {
         "nathan": {
-          "points": 178,
-          "wins": 73,
+          "points": 181,
+          "wins": 74,
           "losses": 49,
-          "expectedWins": 71.9,
-          "expectedLosses": 50.1,
-          "priced": 122,
-          "pricedWins": 73,
-          "expectedPoints": 175.5,
-          "pricedPoints": 178
+          "expectedWins": 72.7,
+          "expectedLosses": 50.3,
+          "priced": 123,
+          "pricedWins": 74,
+          "expectedPoints": 177.7,
+          "pricedPoints": 181
         },
         "tconn": {
           "points": 173,
           "wins": 69,
-          "losses": 54,
-          "expectedWins": 69.6,
-          "expectedLosses": 53.4,
-          "priced": 123,
+          "losses": 55,
+          "expectedWins": 69.9,
+          "expectedLosses": 54.1,
+          "priced": 124,
           "pricedWins": 69,
-          "expectedPoints": 175.1,
+          "expectedPoints": 176,
           "pricedPoints": 173
         },
         "leandro": {
@@ -12899,26 +12899,26 @@
       },
       "weekly": {
         "nathan": {
-          "points": 3,
-          "wins": 1,
+          "points": 6,
+          "wins": 2,
           "losses": 0,
-          "expectedWins": 0.4,
-          "expectedLosses": 0.6,
-          "priced": 1,
-          "pricedWins": 1,
-          "expectedPoints": 1.2,
-          "pricedPoints": 3,
-          "remaining": 7,
+          "expectedWins": 1.1,
+          "expectedLosses": 0.9,
+          "priced": 2,
+          "pricedWins": 2,
+          "expectedPoints": 3.4,
+          "pricedPoints": 6,
+          "remaining": 8,
           "collisionLoss": 2,
-          "ceiling": 17,
-          "slatePriced": 8,
-          "slateExpectedWins": 3.7,
-          "slateExpectedLosses": 4.3,
-          "slateExpectedPoints": 8.8,
-          "slateGames": 8,
+          "ceiling": 23,
+          "slatePriced": 9,
+          "slateExpectedWins": 4,
+          "slateExpectedLosses": 5,
+          "slateExpectedPoints": 9.6,
+          "slateGames": 10,
           "teams": {
-            "Miami": "-",
-            "Iowa": "W",
+            "Miami": "W-",
+            "Iowa": "W-",
             "Arizona State": "-",
             "East Carolina": "-",
             "Western Michigan": "-",
@@ -12929,7 +12929,11 @@
           "games": {
             "Miami": [
               {
-                "opp": "Texas Tech"
+                "opp": "Texas Tech",
+                "score": "35-33"
+              },
+              {
+                "opp": "Utah"
               }
             ],
             "Iowa": [
@@ -12937,6 +12941,9 @@
                 "opp": "Tennessee",
                 "away": true,
                 "score": "25-24"
+              },
+              {
+                "opp": "Notre Dame"
               }
             ],
             "Arizona State": [
@@ -12974,16 +12981,16 @@
         "tconn": {
           "points": 3,
           "wins": 1,
-          "losses": 0,
-          "expectedWins": 0.8,
-          "expectedLosses": 0.2,
-          "priced": 1,
+          "losses": 1,
+          "expectedWins": 1.1,
+          "expectedLosses": 0.9,
+          "priced": 2,
           "pricedWins": 1,
-          "expectedPoints": 2.5,
+          "expectedPoints": 3.3,
           "pricedPoints": 3,
-          "remaining": 6,
+          "remaining": 5,
           "collisionLoss": 0,
-          "ceiling": 18,
+          "ceiling": 15,
           "slatePriced": 7,
           "slateExpectedWins": 3.2,
           "slateExpectedLosses": 3.8,
@@ -12992,7 +12999,7 @@
           "teams": {
             "Virginia": "-",
             "Penn State": "-",
-            "Texas Tech": "-",
+            "Texas Tech": "L",
             "Alabama": "W",
             "Tulane": "-",
             "Delaware": "-",
@@ -13012,7 +13019,8 @@
             "Texas Tech": [
               {
                 "opp": "Miami",
-                "away": true
+                "away": true,
+                "score": "33-35"
               }
             ],
             "Alabama": [
@@ -13110,16 +13118,17 @@
           "pricedWins": 0,
           "expectedPoints": 0.8,
           "pricedPoints": 0,
-          "remaining": 6,
+          "remaining": 7,
           "collisionLoss": 2,
-          "ceiling": 12,
+          "ceiling": 15,
           "slatePriced": 7,
           "slateExpectedWins": 3.9,
           "slateExpectedLosses": 3.1,
           "slateExpectedPoints": 9,
-          "slateGames": 7,
+          "slateGames": 8,
           "teams": {
             "Pittsburgh": "-",
+            "Utah": "-",
             "Georgia": "-",
             "Kennesaw State": "L",
             "Central Michigan": "-",
@@ -13131,6 +13140,11 @@
             "Pittsburgh": [
               {
                 "opp": "James Madison"
+              }
+            ],
+            "Utah": [
+              {
+                "opp": "Miami"
               }
             ],
             "Georgia": [
@@ -13241,18 +13255,18 @@
           "pricedWins": 1,
           "expectedPoints": 2.7,
           "pricedPoints": 3,
-          "remaining": 6,
+          "remaining": 7,
           "collisionLoss": 2,
-          "ceiling": 15,
+          "ceiling": 18,
           "slatePriced": 7,
           "slateExpectedWins": 4.3,
           "slateExpectedLosses": 2.7,
           "slateExpectedPoints": 10.5,
-          "slateGames": 7,
+          "slateGames": 8,
           "teams": {
             "Clemson": "-",
             "USC": "-",
-            "Texas": "W",
+            "Texas": "W-",
             "Memphis": "-",
             "Middle Tennessee": "-",
             "Oregon State": "-",
@@ -13273,6 +13287,9 @@
               {
                 "opp": "Boise State",
                 "score": "44-18"
+              },
+              {
+                "opp": "Wake Forest"
               }
             ],
             "Memphis": [
@@ -13569,40 +13586,6 @@
     "games": [
       {
         "key": "1|01",
-        "id": 401874298,
-        "week": 1,
-        "seasonType": "postseason",
-        "date": "2026-12-20T00:30:00.000Z",
-        "away": {
-          "team": "Texas Tech",
-          "manager": "tconn",
-          "tier": "p4",
-          "conf": "Big 12",
-          "draft": "Texas Tech Red Raiders"
-        },
-        "home": {
-          "team": "Miami",
-          "manager": "nathan",
-          "tier": "p4",
-          "conf": "ACC",
-          "draft": "Miami Hurricanes"
-        },
-        "neutral": false,
-        "h2h": true,
-        "sameManager": false,
-        "stakes": 3,
-        "spread": {
-          "spread": -8.5,
-          "favorite": "Miami",
-          "formatted": "Miami -8.5",
-          "overUnder": 61.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-19T22:30:59.515Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "1|01",
         "id": 401874411,
         "week": 1,
         "seasonType": "postseason",
@@ -13630,8 +13613,8 @@
           "favorite": "Washington",
           "formatted": "Washington -9.5",
           "overUnder": 49.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13664,8 +13647,8 @@
           "favorite": "James Madison",
           "formatted": "James Madison -5.5",
           "overUnder": 51.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13736,6 +13719,32 @@
           "seenAt": "2026-12-17T05:57:40.763Z",
           "closed": false
         }
+      },
+      {
+        "key": "1|01",
+        "id": 401874299,
+        "week": 1,
+        "seasonType": "postseason",
+        "date": "2026-12-31T00:30:00.000Z",
+        "away": {
+          "team": "Miami",
+          "manager": "nathan",
+          "tier": "p4",
+          "conf": "ACC",
+          "draft": "Miami Hurricanes"
+        },
+        "home": {
+          "team": "Utah",
+          "manager": "charlie",
+          "tier": "p4",
+          "conf": "Big 12",
+          "draft": "Utah Utes"
+        },
+        "neutral": true,
+        "h2h": true,
+        "sameManager": false,
+        "stakes": 3,
+        "spread": null
       },
       {
         "key": "1|01",
@@ -13834,8 +13843,8 @@
           "favorite": "App State",
           "formatted": "App State -7",
           "overUnder": 51.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13868,8 +13877,8 @@
           "favorite": "Texas State",
           "formatted": "Texas State -13.5",
           "overUnder": 56.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13902,8 +13911,8 @@
           "favorite": "Delaware",
           "formatted": "Delaware -3",
           "overUnder": 55.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13936,8 +13945,8 @@
           "favorite": "Louisiana",
           "formatted": "Louisiana -3",
           "overUnder": 48.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -13970,8 +13979,8 @@
           "favorite": "Air Force",
           "formatted": "Air Force -9.5",
           "overUnder": 54.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14004,8 +14013,8 @@
           "favorite": "Liberty",
           "formatted": "Liberty -3",
           "overUnder": 43.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14038,8 +14047,8 @@
           "favorite": "Wyoming",
           "formatted": "Wyoming -1.5",
           "overUnder": 45.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14072,8 +14081,8 @@
           "favorite": "UNLV",
           "formatted": "UNLV -2.5",
           "overUnder": 51.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14106,8 +14115,8 @@
           "favorite": "Marshall",
           "formatted": "Marshall -3.5",
           "overUnder": 47.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14174,8 +14183,8 @@
           "favorite": "Northwestern",
           "formatted": "Northwestern -2.5",
           "overUnder": 43.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14385,6 +14394,66 @@
       },
       {
         "key": "1|01",
+        "id": 401874320,
+        "week": 1,
+        "seasonType": "postseason",
+        "date": "2027-01-01T17:00:00.000Z",
+        "away": {
+          "team": "Iowa",
+          "manager": "nathan",
+          "tier": "p4",
+          "conf": "Big Ten",
+          "draft": "Iowa Hawkeyes"
+        },
+        "home": {
+          "team": "Notre Dame",
+          "manager": null,
+          "tier": null,
+          "conf": null,
+          "draft": "Notre Dame"
+        },
+        "neutral": true,
+        "h2h": false,
+        "sameManager": false,
+        "stakes": 3,
+        "spread": {
+          "spread": -9.5,
+          "favorite": "Notre Dame",
+          "formatted": "Notre Dame -9.5",
+          "overUnder": null,
+          "provider": "Bovada",
+          "seenAt": "2026-12-20T10:03:36.985Z",
+          "closed": false
+        }
+      },
+      {
+        "key": "1|01",
+        "id": 401874321,
+        "week": 1,
+        "seasonType": "postseason",
+        "date": "2027-01-02T01:00:00.000Z",
+        "away": {
+          "team": "Texas",
+          "manager": "devish",
+          "tier": "p4",
+          "conf": "SEC",
+          "draft": "Texas Longhorns"
+        },
+        "home": {
+          "team": "Wake Forest",
+          "manager": null,
+          "tier": null,
+          "conf": null,
+          "draft": "Wake Forest"
+        },
+        "neutral": true,
+        "h2h": false,
+        "sameManager": false,
+        "stakes": 3,
+        "spread": null
+      },
+      {
+        "key": "1|01",
         "id": 401874432,
         "week": 1,
         "seasonType": "postseason",
@@ -14480,8 +14549,8 @@
           "favorite": "Georgia Southern",
           "formatted": "Georgia Southern -10.5",
           "overUnder": 53.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
@@ -14514,8 +14583,8 @@
           "favorite": "Oregon State",
           "formatted": "Oregon State -1.5",
           "overUnder": 64.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-20T05:08:38.406Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-20T10:03:36.985Z",
           "closed": false
         }
       },
