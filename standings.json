@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T22:31:05.073Z",
+  "generatedAt": "2026-12-20T01:21:44.972Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": true,
-  "linesFetchedAt": "2026-12-19T22:30:59.515Z",
+  "linesFetchedAt": "2026-12-20T01:21:44.197Z",
   "standings": [
     {
       "manager": "adam",
@@ -372,12 +372,133 @@
       }
     },
     {
+      "manager": "devish",
+      "points": 177,
+      "wins": 72,
+      "losses": 50,
+      "remaining": 6,
+      "ceiling": 189,
+      "collisionLoss": 2,
+      "teams": {
+        "Clemson": {
+          "team": "Clemson",
+          "draft": "Clemson Tigers",
+          "conf": "ACC",
+          "tier": "p4",
+          "wins": 8,
+          "losses": 4,
+          "points": 24,
+          "remaining": 1,
+          "ceiling": 27
+        },
+        "USC": {
+          "team": "USC",
+          "draft": "USC Trojans",
+          "conf": "Big Ten",
+          "tier": "p4",
+          "wins": 9,
+          "losses": 3,
+          "points": 27,
+          "remaining": 1,
+          "ceiling": 30
+        },
+        "TCU": {
+          "team": "TCU",
+          "draft": "TCU Horned Frogs",
+          "conf": "Big 12",
+          "tier": "p4",
+          "wins": 5,
+          "losses": 7,
+          "points": 15,
+          "remaining": 0,
+          "ceiling": 15
+        },
+        "Texas": {
+          "team": "Texas",
+          "draft": "Texas Longhorns",
+          "conf": "SEC",
+          "tier": "p4",
+          "wins": 11,
+          "losses": 3,
+          "points": 33,
+          "remaining": 0,
+          "ceiling": 33
+        },
+        "Memphis": {
+          "team": "Memphis",
+          "draft": "Memphis Tigers",
+          "conf": "American Athletic",
+          "tier": "g5",
+          "wins": 8,
+          "losses": 4,
+          "points": 16,
+          "remaining": 1,
+          "ceiling": 18
+        },
+        "Middle Tennessee": {
+          "team": "Middle Tennessee",
+          "draft": "Middle Tennesee Blue Raiders",
+          "conf": "Conference USA",
+          "tier": "g5",
+          "wins": 7,
+          "losses": 5,
+          "points": 14,
+          "remaining": 1,
+          "ceiling": 16
+        },
+        "Eastern Michigan": {
+          "team": "Eastern Michigan",
+          "draft": "Eastern Michigan Eagles",
+          "conf": "Mid-American",
+          "tier": "g5",
+          "wins": 5,
+          "losses": 7,
+          "points": 10,
+          "remaining": 0,
+          "ceiling": 10
+        },
+        "Nevada": {
+          "team": "Nevada",
+          "draft": "Nevada Wolkpack",
+          "conf": "Mountain West",
+          "tier": "g5",
+          "wins": 5,
+          "losses": 7,
+          "points": 10,
+          "remaining": 0,
+          "ceiling": 10
+        },
+        "Oregon State": {
+          "team": "Oregon State",
+          "draft": "Oregon State Beavers",
+          "conf": "Pac-12",
+          "tier": "g5",
+          "wins": 7,
+          "losses": 5,
+          "points": 14,
+          "remaining": 1,
+          "ceiling": 16
+        },
+        "App State": {
+          "team": "App State",
+          "draft": "App State Mountaineers",
+          "conf": "Sun Belt",
+          "tier": "g5",
+          "wins": 7,
+          "losses": 5,
+          "points": 14,
+          "remaining": 1,
+          "ceiling": 16
+        }
+      }
+    },
+    {
       "manager": "clint",
       "points": 174,
       "wins": 71,
-      "losses": 52,
-      "remaining": 5,
-      "ceiling": 187,
+      "losses": 53,
+      "remaining": 4,
+      "ceiling": 185,
       "collisionLoss": 0,
       "teams": {
         "NC State": {
@@ -474,10 +595,10 @@
           "conf": "Pac-12",
           "tier": "g5",
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "points": 22,
-          "remaining": 1,
-          "ceiling": 24
+          "remaining": 0,
+          "ceiling": 22
         },
         "Arkansas State": {
           "team": "Arkansas State",
@@ -489,127 +610,6 @@
           "points": 10,
           "remaining": 0,
           "ceiling": 10
-        }
-      }
-    },
-    {
-      "manager": "devish",
-      "points": 174,
-      "wins": 71,
-      "losses": 50,
-      "remaining": 7,
-      "ceiling": 189,
-      "collisionLoss": 2,
-      "teams": {
-        "Clemson": {
-          "team": "Clemson",
-          "draft": "Clemson Tigers",
-          "conf": "ACC",
-          "tier": "p4",
-          "wins": 8,
-          "losses": 4,
-          "points": 24,
-          "remaining": 1,
-          "ceiling": 27
-        },
-        "USC": {
-          "team": "USC",
-          "draft": "USC Trojans",
-          "conf": "Big Ten",
-          "tier": "p4",
-          "wins": 9,
-          "losses": 3,
-          "points": 27,
-          "remaining": 1,
-          "ceiling": 30
-        },
-        "TCU": {
-          "team": "TCU",
-          "draft": "TCU Horned Frogs",
-          "conf": "Big 12",
-          "tier": "p4",
-          "wins": 5,
-          "losses": 7,
-          "points": 15,
-          "remaining": 0,
-          "ceiling": 15
-        },
-        "Texas": {
-          "team": "Texas",
-          "draft": "Texas Longhorns",
-          "conf": "SEC",
-          "tier": "p4",
-          "wins": 10,
-          "losses": 3,
-          "points": 30,
-          "remaining": 1,
-          "ceiling": 33
-        },
-        "Memphis": {
-          "team": "Memphis",
-          "draft": "Memphis Tigers",
-          "conf": "American Athletic",
-          "tier": "g5",
-          "wins": 8,
-          "losses": 4,
-          "points": 16,
-          "remaining": 1,
-          "ceiling": 18
-        },
-        "Middle Tennessee": {
-          "team": "Middle Tennessee",
-          "draft": "Middle Tennesee Blue Raiders",
-          "conf": "Conference USA",
-          "tier": "g5",
-          "wins": 7,
-          "losses": 5,
-          "points": 14,
-          "remaining": 1,
-          "ceiling": 16
-        },
-        "Eastern Michigan": {
-          "team": "Eastern Michigan",
-          "draft": "Eastern Michigan Eagles",
-          "conf": "Mid-American",
-          "tier": "g5",
-          "wins": 5,
-          "losses": 7,
-          "points": 10,
-          "remaining": 0,
-          "ceiling": 10
-        },
-        "Nevada": {
-          "team": "Nevada",
-          "draft": "Nevada Wolkpack",
-          "conf": "Mountain West",
-          "tier": "g5",
-          "wins": 5,
-          "losses": 7,
-          "points": 10,
-          "remaining": 0,
-          "ceiling": 10
-        },
-        "Oregon State": {
-          "team": "Oregon State",
-          "draft": "Oregon State Beavers",
-          "conf": "Pac-12",
-          "tier": "g5",
-          "wins": 7,
-          "losses": 5,
-          "points": 14,
-          "remaining": 1,
-          "ceiling": 16
-        },
-        "App State": {
-          "team": "App State",
-          "draft": "App State Mountaineers",
-          "conf": "Sun Belt",
-          "tier": "g5",
-          "wins": 7,
-          "losses": 5,
-          "points": 14,
-          "remaining": 1,
-          "ceiling": 16
         }
       }
     },
@@ -980,8 +980,8 @@
   "projection": {
     "key": "1|01",
     "label": "Postseason 1",
-    "games": 31,
-    "projected": 31,
+    "games": 30,
+    "projected": 30,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -1017,13 +1017,13 @@
         "wins": 77,
         "losses": 51,
         "points": 189,
-        "gained": 15,
-        "rankDelta": 2,
-        "expectedGained": 10.5,
-        "expectedPoints": 184.5,
-        "expectedWins": 75.3,
-        "expectedLosses": 52.7,
-        "expectedRankDelta": 1,
+        "gained": 12,
+        "rankDelta": 1,
+        "expectedGained": 7.8,
+        "expectedPoints": 184.8,
+        "expectedWins": 75.4,
+        "expectedLosses": 52.6,
+        "expectedRankDelta": 0,
         "modelled": 0
       },
       "nathan": {
@@ -1044,11 +1044,11 @@
         "losses": 55,
         "points": 180,
         "gained": 6,
-        "rankDelta": -1,
-        "expectedGained": 5,
-        "expectedPoints": 179,
-        "expectedWins": 72.8,
-        "expectedLosses": 55.2,
+        "rankDelta": 0,
+        "expectedGained": 4.8,
+        "expectedPoints": 178.8,
+        "expectedWins": 72.7,
+        "expectedLosses": 55.3,
         "expectedRankDelta": -1,
         "modelled": 0
       },
@@ -1058,11 +1058,11 @@
         "points": 175,
         "gained": 2,
         "rankDelta": 0,
-        "expectedGained": 5.9,
-        "expectedPoints": 178.9,
+        "expectedGained": 6,
+        "expectedPoints": 179,
         "expectedWins": 71.4,
         "expectedLosses": 57.6,
-        "expectedRankDelta": 0,
+        "expectedRankDelta": 1,
         "modelled": 0
       },
       "leandro": {
@@ -1094,7 +1094,7 @@
     }
   },
   "luck": {
-    "games": 711,
+    "games": 712,
     "unpriced": 0,
     "managers": {
       "adam": {
@@ -1115,17 +1115,17 @@
         "expected": 175.5,
         "delta": 2.5
       },
-      "clint": {
-        "games": 123,
-        "actual": 174,
-        "expected": 172.2,
-        "delta": 1.8
-      },
       "devish": {
-        "games": 121,
+        "games": 122,
+        "actual": 177,
+        "expected": 168.2,
+        "delta": 8.8
+      },
+      "clint": {
+        "games": 124,
         "actual": 174,
-        "expected": 165.5,
-        "delta": 8.5
+        "expected": 172.4,
+        "delta": 1.6
       },
       "tconn": {
         "games": 123,
@@ -12795,7 +12795,7 @@
       "label": "Postseason 1",
       "seasonType": "postseason",
       "week": 1,
-      "games": 7,
+      "games": 8,
       "scheduled": 38,
       "delta": {
         "nathan": 3,
@@ -12803,7 +12803,7 @@
         "leandro": 0,
         "charlie": 0,
         "steve": 0,
-        "devish": 0,
+        "devish": 3,
         "adam": 2,
         "clint": 3
       },
@@ -12864,15 +12864,15 @@
           "pricedPoints": 163
         },
         "devish": {
-          "points": 174,
-          "wins": 71,
+          "points": 177,
+          "wins": 72,
           "losses": 50,
-          "expectedWins": 67.5,
-          "expectedLosses": 53.5,
-          "priced": 121,
-          "pricedWins": 71,
-          "expectedPoints": 165.5,
-          "pricedPoints": 174
+          "expectedWins": 68.4,
+          "expectedLosses": 53.6,
+          "priced": 122,
+          "pricedWins": 72,
+          "expectedPoints": 168.2,
+          "pricedPoints": 177
         },
         "adam": {
           "points": 205,
@@ -12888,12 +12888,12 @@
         "clint": {
           "points": 174,
           "wins": 71,
-          "losses": 52,
-          "expectedWins": 71.5,
-          "expectedLosses": 51.5,
-          "priced": 123,
+          "losses": 53,
+          "expectedWins": 71.6,
+          "expectedLosses": 52.4,
+          "priced": 124,
           "pricedWins": 71,
-          "expectedPoints": 172.2,
+          "expectedPoints": 172.4,
           "pricedPoints": 174
         }
       },
@@ -12987,7 +12987,7 @@
           "slatePriced": 7,
           "slateExpectedWins": 3.2,
           "slateExpectedLosses": 3.8,
-          "slateExpectedPoints": 8.4,
+          "slateExpectedPoints": 8.5,
           "slateGames": 7,
           "teams": {
             "Virginia": "-",
@@ -13232,16 +13232,16 @@
           }
         },
         "devish": {
-          "points": 0,
-          "wins": 0,
+          "points": 3,
+          "wins": 1,
           "losses": 0,
-          "expectedWins": 0,
-          "expectedLosses": 0,
-          "priced": 0,
-          "pricedWins": 0,
-          "expectedPoints": 0,
-          "pricedPoints": 0,
-          "remaining": 7,
+          "expectedWins": 0.9,
+          "expectedLosses": 0.1,
+          "priced": 1,
+          "pricedWins": 1,
+          "expectedPoints": 2.7,
+          "pricedPoints": 3,
+          "remaining": 6,
           "collisionLoss": 2,
           "ceiling": 15,
           "slatePriced": 7,
@@ -13252,7 +13252,7 @@
           "teams": {
             "Clemson": "-",
             "USC": "-",
-            "Texas": "-",
+            "Texas": "W",
             "Memphis": "-",
             "Middle Tennessee": "-",
             "Oregon State": "-",
@@ -13271,7 +13271,8 @@
             ],
             "Texas": [
               {
-                "opp": "Boise State"
+                "opp": "Boise State",
+                "score": "44-18"
               }
             ],
             "Memphis": [
@@ -13378,16 +13379,16 @@
         "clint": {
           "points": 3,
           "wins": 1,
-          "losses": 0,
-          "expectedWins": 0.5,
-          "expectedLosses": 0.5,
-          "priced": 1,
+          "losses": 1,
+          "expectedWins": 0.6,
+          "expectedLosses": 1.4,
+          "priced": 2,
           "pricedWins": 1,
-          "expectedPoints": 1.6,
+          "expectedPoints": 1.8,
           "pricedPoints": 3,
-          "remaining": 5,
+          "remaining": 4,
           "collisionLoss": 0,
-          "ceiling": 16,
+          "ceiling": 14,
           "slatePriced": 6,
           "slateExpectedWins": 2.3,
           "slateExpectedLosses": 3.7,
@@ -13398,7 +13399,7 @@
             "BYU": "W-",
             "Oklahoma": "-",
             "Ohio": "-",
-            "Boise State": "-"
+            "Boise State": "L"
           },
           "games": {
             "Washington": [
@@ -13428,7 +13429,8 @@
             "Boise State": [
               {
                 "opp": "Texas",
-                "away": true
+                "away": true,
+                "score": "18-44"
               }
             ]
           }
@@ -13556,7 +13558,7 @@
       ],
       "runnerUp": {
         "manager": "devish",
-        "value": 8.5,
+        "value": 8.8,
         "detail": "Through postseason 1"
       },
       "changed": false
@@ -13565,40 +13567,6 @@
   "gamesOfWeek": {
     "label": "Postseason 1",
     "games": [
-      {
-        "key": "1|01",
-        "id": 401874297,
-        "week": 1,
-        "seasonType": "postseason",
-        "date": "2026-12-19T20:30:00.000Z",
-        "away": {
-          "team": "Boise State",
-          "manager": "clint",
-          "tier": "g5",
-          "conf": "Pac-12",
-          "draft": "Boise State Broncos"
-        },
-        "home": {
-          "team": "Texas",
-          "manager": "devish",
-          "tier": "p4",
-          "conf": "SEC",
-          "draft": "Texas Longhorns"
-        },
-        "neutral": false,
-        "h2h": true,
-        "sameManager": false,
-        "stakes": 3,
-        "spread": {
-          "spread": -18.5,
-          "favorite": "Texas",
-          "formatted": "Texas -18.5",
-          "overUnder": 51.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-19T19:51:04.706Z",
-          "closed": false
-        }
-      },
       {
         "key": "1|01",
         "id": 401874298,
@@ -14066,12 +14034,12 @@
         "sameManager": false,
         "stakes": 2,
         "spread": {
-          "spread": 2.5,
+          "spread": 1.5,
           "favorite": "Wyoming",
-          "formatted": "Wyoming -2.5",
+          "formatted": "Wyoming -1.5",
           "overUnder": 45.5,
           "provider": "DraftKings",
-          "seenAt": "2026-12-19T19:51:04.706Z",
+          "seenAt": "2026-12-20T01:21:44.197Z",
           "closed": false
         }
       },
