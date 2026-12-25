@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T02:59:51.051Z",
+  "generatedAt": "2026-12-25T05:43:32.857Z",
   "season": 2026,
   "scoring": {
     "p4": 3,
     "g5": 2
   },
   "postseasonScheduled": true,
-  "linesFetchedAt": "2026-12-25T02:59:48.755Z",
+  "linesFetchedAt": "2026-12-25T05:43:32.400Z",
   "standings": [
     {
       "manager": "adam",
@@ -133,9 +133,9 @@
       "manager": "charlie",
       "points": 199,
       "wins": 81,
-      "losses": 44,
-      "remaining": 6,
-      "ceiling": 212,
+      "losses": 45,
+      "remaining": 5,
+      "ceiling": 210,
       "collisionLoss": 2,
       "teams": {
         "Pittsburgh": {
@@ -232,10 +232,10 @@
           "conf": "Pac-12",
           "tier": "g5",
           "wins": 6,
-          "losses": 7,
+          "losses": 8,
           "points": 12,
-          "remaining": 1,
-          "ceiling": 14
+          "remaining": 0,
+          "ceiling": 12
         },
         "James Madison": {
           "team": "James Madison",
@@ -252,10 +252,10 @@
     },
     {
       "manager": "nathan",
-      "points": 183,
-      "wins": 75,
+      "points": 185,
+      "wins": 76,
       "losses": 51,
-      "remaining": 5,
+      "remaining": 4,
       "ceiling": 195,
       "collisionLoss": 0,
       "teams": {
@@ -341,10 +341,10 @@
           "draft": "UNLV Rebels",
           "conf": "Mountain West",
           "tier": "g5",
-          "wins": 8,
+          "wins": 9,
           "losses": 4,
-          "points": 16,
-          "remaining": 1,
+          "points": 18,
+          "remaining": 0,
           "ceiling": 18
         },
         "Texas State": {
@@ -980,8 +980,8 @@
   "projection": {
     "key": "1|01",
     "label": "Postseason 1",
-    "games": 22,
-    "projected": 22,
+    "games": 21,
+    "projected": 21,
     "unprojected": 0,
     "unpriced": 0,
     "pickems": 0,
@@ -1006,10 +1006,10 @@
         "points": 204,
         "gained": 5,
         "rankDelta": 0,
-        "expectedGained": 7.8,
-        "expectedPoints": 206.8,
-        "expectedWins": 84.1,
-        "expectedLosses": 46.9,
+        "expectedGained": 7.2,
+        "expectedPoints": 206.2,
+        "expectedWins": 83.8,
+        "expectedLosses": 47.2,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1017,12 +1017,12 @@
         "wins": 78,
         "losses": 53,
         "points": 190,
-        "gained": 7,
+        "gained": 5,
         "rankDelta": 0,
-        "expectedGained": 5.2,
-        "expectedPoints": 188.2,
-        "expectedWins": 77.2,
-        "expectedLosses": 53.8,
+        "expectedGained": 3.9,
+        "expectedPoints": 188.9,
+        "expectedWins": 77.5,
+        "expectedLosses": 53.5,
         "expectedRankDelta": 0,
         "modelled": 0
       },
@@ -1094,7 +1094,7 @@
     }
   },
   "luck": {
-    "games": 723,
+    "games": 724,
     "unpriced": 0,
     "managers": {
       "adam": {
@@ -1104,16 +1104,16 @@
         "delta": 15
       },
       "charlie": {
-        "games": 125,
+        "games": 126,
         "actual": 199,
-        "expected": 191.9,
-        "delta": 7.1
+        "expected": 192.5,
+        "delta": 6.5
       },
       "nathan": {
-        "games": 126,
-        "actual": 183,
-        "expected": 180.4,
-        "delta": 2.6
+        "games": 127,
+        "actual": 185,
+        "expected": 181.8,
+        "delta": 3.2
       },
       "devish": {
         "games": 125,
@@ -12795,10 +12795,10 @@
       "label": "Postseason 1",
       "seasonType": "postseason",
       "week": 1,
-      "games": 19,
+      "games": 20,
       "scheduled": 41,
       "delta": {
-        "nathan": 8,
+        "nathan": 10,
         "tconn": 3,
         "leandro": 2,
         "charlie": 2,
@@ -12809,15 +12809,15 @@
       },
       "cumulative": {
         "nathan": {
-          "points": 183,
-          "wins": 75,
+          "points": 185,
+          "wins": 76,
           "losses": 51,
-          "expectedWins": 73.9,
-          "expectedLosses": 52.1,
-          "priced": 126,
-          "pricedWins": 75,
-          "expectedPoints": 180.4,
-          "pricedPoints": 183
+          "expectedWins": 74.6,
+          "expectedLosses": 52.4,
+          "priced": 127,
+          "pricedWins": 76,
+          "expectedPoints": 181.8,
+          "pricedPoints": 185
         },
         "tconn": {
           "points": 173,
@@ -12844,12 +12844,12 @@
         "charlie": {
           "points": 199,
           "wins": 81,
-          "losses": 44,
-          "expectedWins": 78.2,
-          "expectedLosses": 46.8,
-          "priced": 125,
+          "losses": 45,
+          "expectedWins": 78.5,
+          "expectedLosses": 47.5,
+          "priced": 126,
           "pricedWins": 81,
-          "expectedPoints": 191.9,
+          "expectedPoints": 192.5,
           "pricedPoints": 199
         },
         "steve": {
@@ -12899,16 +12899,16 @@
       },
       "weekly": {
         "nathan": {
-          "points": 8,
-          "wins": 3,
+          "points": 10,
+          "wins": 4,
           "losses": 2,
-          "expectedWins": 2.4,
-          "expectedLosses": 2.6,
-          "priced": 5,
-          "pricedWins": 3,
-          "expectedPoints": 6.1,
-          "pricedPoints": 8,
-          "remaining": 5,
+          "expectedWins": 3.1,
+          "expectedLosses": 2.9,
+          "priced": 6,
+          "pricedWins": 4,
+          "expectedPoints": 7.5,
+          "pricedPoints": 10,
+          "remaining": 4,
           "collisionLoss": 0,
           "ceiling": 20,
           "slatePriced": 10,
@@ -12922,7 +12922,7 @@
             "Arizona State": "L",
             "East Carolina": "-",
             "Western Michigan": "L",
-            "UNLV": "-",
+            "UNLV": "W",
             "Texas State": "W",
             "Marshall": "-"
           },
@@ -12965,7 +12965,8 @@
             ],
             "UNLV": [
               {
-                "opp": "San Diego State"
+                "opp": "San Diego State",
+                "score": "47-25"
               }
             ],
             "Texas State": [
@@ -13118,16 +13119,16 @@
         "charlie": {
           "points": 2,
           "wins": 1,
-          "losses": 1,
-          "expectedWins": 1.1,
-          "expectedLosses": 0.9,
-          "priced": 2,
+          "losses": 2,
+          "expectedWins": 1.5,
+          "expectedLosses": 1.5,
+          "priced": 3,
           "pricedWins": 1,
-          "expectedPoints": 2.3,
+          "expectedPoints": 2.9,
           "pricedPoints": 2,
-          "remaining": 6,
+          "remaining": 5,
           "collisionLoss": 2,
-          "ceiling": 15,
+          "ceiling": 13,
           "slatePriced": 8,
           "slateExpectedWins": 4.2,
           "slateExpectedLosses": 3.8,
@@ -13140,7 +13141,7 @@
             "Kennesaw State": "L",
             "Central Michigan": "-",
             "Air Force": "W",
-            "San Diego State": "-",
+            "San Diego State": "L",
             "James Madison": "-"
           },
           "games": {
@@ -13178,7 +13179,8 @@
             ],
             "San Diego State": [
               {
-                "opp": "UNLV"
+                "opp": "UNLV",
+                "score": "25-47"
               }
             ],
             "James Madison": [
@@ -13626,8 +13628,8 @@
           "favorite": "James Madison",
           "formatted": "James Madison -5.5",
           "overUnder": 50.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-25T02:59:48.755Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13660,8 +13662,8 @@
           "favorite": "Virginia Tech",
           "formatted": "Virginia Tech -1.5",
           "overUnder": 48.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T15:43:58.705Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13694,8 +13696,8 @@
           "favorite": "Oregon",
           "formatted": "Oregon -3",
           "overUnder": 57.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T21:19:22.675Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13728,8 +13730,8 @@
           "favorite": "Miami",
           "formatted": "Miami -1.5",
           "overUnder": 59.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13762,8 +13764,8 @@
           "favorite": "USC",
           "formatted": "USC -1.5",
           "overUnder": 62.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T21:19:22.675Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13803,40 +13805,6 @@
       },
       {
         "key": "1|01",
-        "id": 401874416,
-        "week": 1,
-        "seasonType": "postseason",
-        "date": "2026-12-25T00:00:00.000Z",
-        "away": {
-          "team": "San Diego State",
-          "manager": "charlie",
-          "tier": "g5",
-          "conf": "Pac-12",
-          "draft": "San Diego State Aztecs"
-        },
-        "home": {
-          "team": "UNLV",
-          "manager": "nathan",
-          "tier": "g5",
-          "conf": "Mountain West",
-          "draft": "UNLV Rebels"
-        },
-        "neutral": true,
-        "h2h": true,
-        "sameManager": false,
-        "stakes": 2,
-        "spread": {
-          "spread": -7,
-          "favorite": "UNLV",
-          "formatted": "UNLV -7",
-          "overUnder": 50.5,
-          "provider": "DraftKings",
-          "seenAt": "2026-12-25T02:59:48.755Z",
-          "closed": false
-        }
-      },
-      {
-        "key": "1|01",
         "id": 401874420,
         "week": 1,
         "seasonType": "postseason",
@@ -13864,8 +13832,8 @@
           "favorite": "Marshall",
           "formatted": "Marshall -3.5",
           "overUnder": 45.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T15:43:58.705Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13932,8 +13900,8 @@
           "favorite": "Northwestern",
           "formatted": "Northwestern -2.5",
           "overUnder": 42.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T21:19:22.675Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -13966,8 +13934,8 @@
           "favorite": "Arizona",
           "formatted": "Arizona -5.5",
           "overUnder": 51.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14000,8 +13968,8 @@
           "favorite": "Clemson",
           "formatted": "Clemson -2.5",
           "overUnder": 51.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14034,8 +14002,8 @@
           "favorite": "Auburn",
           "formatted": "Auburn -7.5",
           "overUnder": 50.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14068,8 +14036,8 @@
           "favorite": "Kentucky",
           "formatted": "Kentucky -3",
           "overUnder": 45.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14102,8 +14070,8 @@
           "favorite": "Florida",
           "formatted": "Florida -3",
           "overUnder": 46.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T15:43:58.705Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14136,8 +14104,8 @@
           "favorite": "UCLA",
           "formatted": "UCLA -4.5",
           "overUnder": 49.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
@@ -14306,8 +14274,8 @@
           "favorite": "South Carolina",
           "formatted": "South Carolina -14.5",
           "overUnder": 46.5,
-          "provider": "Draft Kings",
-          "seenAt": "2026-12-24T06:12:54.742Z",
+          "provider": "DraftKings",
+          "seenAt": "2026-12-25T05:43:32.400Z",
           "closed": false
         }
       },
